@@ -13,7 +13,14 @@
 <link rel="canonical" href="https://www.infokrakow24.pl/category/warto-wiedziec/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://www.infokrakow24.pl/"}, {"@type": "ListItem", "position": 2, "name": "Warto wiedzieć", "item": "https://www.infokrakow24.pl/category/warto-wiedziec/"}]}</script>
 <meta name="theme-color" content="#0A1D45">
-<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="img/favicon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:image" content="https://wylinka-podglad.pl/infokrakow24-koncepcja/img/og-infokrakow24.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="InfoKraków24 - Małopolski Serwis Informacyjny">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2026}
@@ -308,6 +315,53 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
 .formaty b{display:block;font:700 18px/1.3 var(--h);color:var(--granat)}
 .formaty span{display:block;margin-top:6px;font-size:15.5px;color:#3A4356}
 @media (max-width:620px){.formaty{grid-template-columns:1fr}}
+/* logo */
+.logo img{width:250px}
+.stopka img{width:210px}
+@media (max-width:900px){.logo img{width:160px}}
+/* miejsca reklamowe Google AdSense: wysokość zarezerwowana z góry, bez przeskoków (CLS) */
+.rek{background:#fff;padding:14px 0}
+.rek .w{display:flex;flex-direction:column;align-items:center}
+.rek-et{font:600 11px/1 var(--b);letter-spacing:.12em;text-transform:uppercase;color:#7A8496;margin-bottom:7px}
+.rek-m{width:100%;max-width:970px;min-height:90px;display:grid;place-items:center;background:repeating-linear-gradient(-45deg,#F6F7FA 0 10px,#F1F3F7 10px 20px);border:1px solid #E3E7EE;color:#8A93A3;font:500 13px/1.4 var(--b);text-align:center;contain:layout}
+.rek-top{border-bottom:1px solid var(--linia)}
+.rek-sek{padding:clamp(18px,3vw,34px) 0}
+.rek-sek .rek-m{min-height:250px;max-width:970px}
+.rek-art{margin:2em 0;padding:0}
+.rek-art .rek-m{min-height:280px;max-width:100%}
+@media (max-width:760px){.rek-m{min-height:100px}.rek-sek .rek-m{min-height:250px;max-width:336px}.rek-art .rek-m{min-height:280px;max-width:336px}.rek{padding:10px 0}}
+.dz-pasek+.rek-top{border-top:0}
+.rek-m .rt{display:none}
+@media (max-width:760px){.rek-m .rd{display:none}.rek-m .rt{display:inline}}
+/* temat dnia: najnowszy artykuł, układ dzielony (zdjęcie w natywnej rozdzielczości + panel) */
+.td{position:relative;background:var(--granat-g);color:#fff;overflow:hidden}
+.td-in{display:grid;grid-template-columns:minmax(0,1fr) min(var(--td-w),50vw);min-height:max(540px,min(calc(100svh - 90px - 132px),var(--td-h)))}
+.td-tx{display:flex;flex-direction:column;justify-content:center;padding:48px clamp(28px,3.4vw,64px) 84px max(var(--wn),calc((100vw - var(--max))/2 + var(--wn)));position:relative;z-index:2}
+.td-f{position:relative;margin:0}
+.td-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.td-f::before{content:"";position:absolute;inset:0 auto 0 0;width:120px;background:linear-gradient(90deg,var(--granat-g),rgba(6,20,51,0));z-index:1}
+.td-lab{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.td-nowe{font:700 12.5px/1 var(--h);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(6,20,51,.78);padding:7px 10px}
+.td h2{color:#fff;font-size:clamp(28px,2.35vw,46px);font-weight:800;line-height:1.1;margin:18px 0 0;text-wrap:balance}
+.td p{font-size:clamp(16px,1.2vw,19px);line-height:1.55;color:#E4E8F0;margin:16px 0 0;max-width:36em}
+.td .meta{color:#C9D1E0;margin-top:14px;font-size:15px}
+.td .btn{align-self:flex-start;margin-top:26px}
+.td .luk{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(26px,3.6vw,52px);z-index:3}
+@media (max-width:900px){
+ .td-in{display:block;position:relative;height:max(500px,min(calc(100svh - 62px - 126px),var(--td-h)));min-height:0}
+ .td-f{position:absolute;inset:0}
+ .td-f img{object-position:50% 50%}
+ .td-f::before{inset:auto 0 0 0;width:auto;height:66%;background:linear-gradient(180deg,rgba(6,20,51,0),rgba(6,20,51,.78) 30%,rgba(6,20,51,.97) 62%)}
+ .td-tx{position:absolute;left:0;right:0;bottom:0;padding:0 var(--wn) 44px}
+ .td h2{font-size:clamp(22px,6.2vw,27px);margin-top:12px}
+ .td p{font-size:15.5px;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .td .meta{font-size:13.5px;margin-top:8px}
+ .td .btn{margin-top:16px}
+}
+.archiwa{margin-top:36px;font-size:15.5px;color:var(--blady)}
+.archiwa a{color:var(--granat);font-weight:600;text-decoration:underline}
+.form .dokad{grid-column:1/-1;font-size:14.5px;color:var(--blady);margin:0}
+.form .dokad b{color:var(--granat)}
 /* cookies */
 .cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;max-width:760px;margin:0 auto;background:var(--granat-g);color:#E7EBF3;padding:14px 16px;display:flex;gap:12px 18px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.45;box-shadow:0 10px 30px rgba(6,20,51,.35)}
 .cookies[hidden]{display:none}
@@ -325,7 +379,7 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
 <body>
 <header class="top">
  <div class="w">
-  <a class="logo" href="./" aria-label="InfoKraków24 - strona główna"><img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w" sizes="(max-width:900px) 150px, 240px" width="330" height="110" alt="InfoKraków24 - Małopolski Serwis Informacyjny"></a>
+  <a class="logo" href="./" aria-label="InfoKraków24 - strona główna"><img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w, img/logo-990.webp 990w" sizes="(max-width:900px) 160px, 250px" width="330" height="104" alt="InfoKraków24 - Małopolski Serwis Informacyjny"></a>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 8h20M3 14h20M2 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
   <nav class="menu" id="menu" aria-label="Menu główne">
    <a href="./">Strona główna</a>
@@ -339,9 +393,7 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
    <a class="tel-only" href="warto-wiedziec.html" aria-current="page">Warto wiedzieć</a>
    <a class="tel-only" href="komunikaty.html">Komunikaty</a>
    <a class="tel-only" href="ciekawostki.html">Ciekawostki</a>
-   <a class="tel-only" href="podroze.html">Podróże dalekie i bliskie</a>
-   <a class="tel-only" href="wywiady-felietony.html">Wywiady i felietony</a>
-   <a class="tel-only" href="blogi.html">Blogi, opinie, komentarze</a>
+   <a class="tel-only" href="wywiady-opinie-podroze.html">Wywiady, opinie i podróże</a>
    <span class="gr-tel tel-only">Dla partnerów</span>
    <a class="tel-only" href="reklama.html">Reklama</a>
    <a class="tel-only" href="patronat-medialny.html">Patronat medialny</a>
@@ -350,7 +402,8 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
   </nav>
  </div>
 </header>
-<nav class="dz-pasek" aria-label="Działy"><ul><li><a href="region.html">Wiadomości z regionu</a></li><li><a href="na-sygnale.html">Na Sygnale</a></li><li><a href="kultura.html">Kultura</a></li><li><a href="sport.html">Sport</a></li><li><a href="warto-wiedziec.html" aria-current="page">Warto wiedzieć</a></li><li><a href="komunikaty.html">Komunikaty</a></li><li><a href="ciekawostki.html">Ciekawostki</a></li><li><a href="smaki-i-smaczki.html">Smaki i smaczki</a></li><li><a href="podroze.html">Podróże</a></li><li><a href="wywiady-felietony.html">Wywiady i felietony</a></li><li><a href="blogi.html">Blogi</a></li></ul></nav>
+<nav class="dz-pasek" aria-label="Działy"><ul><li><a href="region.html">Wiadomości z regionu</a></li><li><a href="na-sygnale.html">Na Sygnale</a></li><li><a href="kultura.html">Kultura</a></li><li><a href="sport.html">Sport</a></li><li><a href="warto-wiedziec.html" aria-current="page">Warto wiedzieć</a></li><li><a href="komunikaty.html">Komunikaty</a></li><li><a href="ciekawostki.html">Ciekawostki</a></li><li><a href="smaki-i-smaczki.html">Smaki i smaczki</a></li><li><a href="wywiady-opinie-podroze.html">Wywiady, opinie i podróże</a></li></ul></nav>
+<aside class="rek rek-top" aria-label="Reklama"><div class="w"><span class="rek-et">Reklama</span><div class="rek-m"><span>Miejsce reklamowe Google AdSense<br><span class="rd">Baner pod nagłówkiem: 970 × 90 / 728 × 90</span><span class="rt">baner 320 × 100</span></span></div></div></aside>
 <main>
 <div class="dz-jasny">
 <nav class="okr w" aria-label="Okruszki"><a href="./">Strona główna</a><span>/</span><b aria-current="page" style="font-weight:600;color:inherit">Warto wiedzieć</b></nav>
@@ -365,30 +418,35 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
   <div class="siatka">
    <a class="k duza" href="https://www.infokrakow24.pl/90146/poznaj-swoj-organizm-w-bonarce-bezplatna-analiza-skladu-ciala-i-konsultacje-z-dietetykami-w-krakowie/">
     <div class="f"><img src="img/a/90146-640.webp" srcset="img/a/90146-640.webp 640w, img/a/90146-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 92vw, 560px" width="640" height="427" alt="Poznaj swój organizm w Bonarce. Bezpłatna analiza składu ciała i konsultacje z dietetykami w Krakowie" loading="lazy" decoding="async"></div>
+    
     <h3>Poznaj swój organizm w Bonarce. Bezpłatna analiza składu ciała i konsultacje z dietetykami w Krakowie</h3>
     <p>W dniach 3-6 grudnia w Centrum Handlowym Bonarka w Krakowie działa interaktywna strefa edukacyjna „Poznaj swój organizm”, przygotowana przez firmę Eli Lilly Polska. Osoby pełnoletnie mogą bezpłatnie wykonać analizę składu ciała…</p>
     <div class="meta">Bogusław Świerzowski, 3 grudnia 2026</div>
    </a>
    <a class="k" href="https://www.infokrakow24.pl/90051/zima-to-ciezki-czas-dla-zwierzat-krakow-przypomina-jak-pomagac-madrze-i-skutecznie/">
     <div class="f"><img src="img/a/90051-640.webp" width="593" height="475" alt="Zima to ciężki czas dla zwierząt. Kraków przypomina, jak pomagać mądrze i skutecznie" loading="lazy" decoding="async"></div>
+    
     <h3>Zima to ciężki czas dla zwierząt. Kraków przypomina, jak pomagać mądrze i skutecznie</h3>
     
     <div class="meta">Bogusław Świerzowski, 24 listopada 2026</div>
    </a>
    <a class="k" href="https://www.infokrakow24.pl/90002/krakow-stawia-na-rodziny-54-miejsca-z-prestizowym-certyfikatem-14-otrzymalo-wyjatkowe-wyroznienie/">
     <div class="f"><img src="img/a/90002-640.webp" srcset="img/a/90002-640.webp 640w, img/a/90002-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 45vw, 400px" width="640" height="427" alt="Kraków stawia na rodziny. 54 miejsca z prestiżowym certyfikatem, 14 otrzymało wyjątkowe wyróżnienie" loading="lazy" decoding="async"></div>
+    
     <h3>Kraków stawia na rodziny. 54 miejsca z prestiżowym certyfikatem, 14 otrzymało wyjątkowe wyróżnienie</h3>
     
     <div class="meta">Milena Kącka, 20 listopada 2026</div>
    </a>
    <a class="k" href="https://www.infokrakow24.pl/89945/przedswiateczny-karp-dla-krakowa-tradycyjne-spotkania-wracaja-do-szesciu-dzielnic-miasta/">
     <div class="f"><img src="img/a/89945-640.webp" width="640" height="427" alt="Przedświąteczny karp dla Krakowa. Tradycyjne spotkania wracają do sześciu dzielnic miasta" loading="lazy" decoding="async"></div>
+    
     <h3>Przedświąteczny karp dla Krakowa. Tradycyjne spotkania wracają do sześciu dzielnic miasta</h3>
     
     <div class="meta">Redakcja Infokrakow24, 20 listopada 2026</div>
    </a>
    <a class="k" href="https://www.infokrakow24.pl/89929/dzielnicowy-z-powolania-i-doswiadczeniem-janusz-buratowski-31-lat-w-policyjnym-mundurze-27-lat-na-stanowisku-dzielnicowego/">
     <div class="f"><img src="img/a/89929-640.webp" width="640" height="427" alt="Dzielnicowy z powołania i doświadczeniem, Janusz Buratowski. 31 lat w policyjnym mundurze, 27 lat na stanowisku dzielnicowego" loading="lazy" decoding="async"></div>
+    
     <h3>Dzielnicowy z powołania i doświadczeniem, Janusz Buratowski. 31 lat w policyjnym mundurze, 27 lat na stanowisku dzielnicowego</h3>
     
     <div class="meta">Bogusław Świerzowski, 18 listopada 2026</div>
@@ -402,11 +460,11 @@ h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;lett
  <div class="w">
   <div class="g" style="grid-template-columns:1.3fr 1fr 1fr 1fr">
    <div>
-    <img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w" sizes="190px" width="330" height="110" alt="InfoKraków24" loading="lazy" decoding="async">
+    <img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w, img/logo-990.webp 990w" sizes="210px" width="330" height="104" alt="InfoKraków24" loading="lazy" decoding="async">
     <p style="margin:16px 0 0">Przedsiębiorstwo Wielobranżowe „SPECIAL” Joanna Schoefer<br>ul. Siarczanogórska 5, 30-698 Kraków<br>NIP 679-226-08-65<br>tel. <a href="tel:+48530012501">530 012 501</a>, <a href="mailto:pw.special@infokrakow24.pl">pw.special@infokrakow24.pl</a></p>
    </div>
    <div><h3>Działy</h3><ul><li><a href="region.html">Wiadomości z regionu</a></li><li><a href="na-sygnale.html">Na Sygnale</a></li><li><a href="kultura.html">Kultura</a></li><li><a href="sport.html">Sport</a></li><li><a href="warto-wiedziec.html">Warto wiedzieć</a></li><li><a href="komunikaty.html">Komunikaty</a></li></ul></div>
-   <div><h3>Więcej</h3><ul><li><a href="ciekawostki.html">Ciekawostki</a></li><li><a href="smaki-i-smaczki.html">Smaki i smaczki</a></li><li><a href="podroze.html">Podróże dalekie i bliskie</a></li><li><a href="wywiady-felietony.html">Wywiady i felietony</a></li><li><a href="blogi.html">Blogi, opinie, komentarze</a></li></ul></div>
+   <div><h3>Więcej</h3><ul><li><a href="ciekawostki.html">Ciekawostki</a></li><li><a href="smaki-i-smaczki.html">Smaki i smaczki</a></li><li><a href="wywiady-opinie-podroze.html">Wywiady, opinie i podróże</a></li></ul></div>
    <div><h3>Portal</h3><ul><li><a href="redakcja.html">Redakcja</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="reklama.html">Reklama</a></li><li><a href="patronat-medialny.html">Patronat medialny</a></li><li><a href="wspolpraca.html">Współpraca</a></li><li><a href="regulamin.html">Regulamin serwisu</a></li><li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li></ul></div>
   </div>
   <div class="d">

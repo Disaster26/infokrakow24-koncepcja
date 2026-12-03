@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>InfoKraków24 - wiadomości z Krakowa i Małopolski</title>
+<meta name="description" content="InfoKraków24, Małopolski Serwis Informacyjny: wiadomości z Krakowa i regionu, Na Sygnale, kultura, sport, komunikaty. Redakcja w Krakowie od 2010 roku.">
+<meta property="og:title" content="InfoKraków24 - wiadomości z Krakowa i Małopolski">
+<meta property="og:description" content="Wiadomości z Krakowa i regionu, Na Sygnale, kultura, sport i komunikaty.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<link rel="canonical" href="https://www.infokrakow24.pl/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"InfoKraków24 - Małopolski Serwis Informacyjny","url":"https://www.infokrakow24.pl/","email":"pw.special@infokrakow24.pl","telephone":"+48530012501","address":{"@type":"PostalAddress","streetAddress":"ul. Siarczanogórska 5","postalCode":"30-698","addressLocality":"Kraków","addressCountry":"PL"}}</script>
+<meta name="theme-color" content="#0A1D45">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/jarmark-tel-1060.webp" media="(max-width:700px)" imagesrcset="img/jarmark-tel-720.webp 720w, img/jarmark-tel-1060.webp 1060w" imagesizes="125vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/jarmark-1920.webp" media="(min-width:701px)" imagesrcset="img/jarmark-1280.webp 1280w, img/jarmark-1920.webp 1920w, img/jarmark-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2026}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--granat:#0A1D45;--granat-g:#061433;--czerwien:#E3000F;--logo-czerw:#F80404;--nieb:#1E88E5;--tekst:#1B2233;--blady:#556074;--szary:#F2F4F8;--linia:#DDE2EA;--h:"Archivo",system-ui,sans-serif;--b:"Figtree",system-ui,sans-serif;--skos:-12deg;--wn:clamp(16px,4vw,48px);--max:1320px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:#fff;color:var(--tekst);font:16.5px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--h);color:var(--granat);margin:0;line-height:1.15;letter-spacing:-.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.w{max-width:var(--max);margin:0 auto;padding:0 var(--wn)}
+
+/* naglowek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;height:90px}
+.logo img{width:240px;height:auto}
+.menu{display:flex;gap:4px;align-items:center}
+.menu a{font:600 15px/1 var(--h);color:var(--granat);padding:12px 11px 14px;position:relative;white-space:nowrap}
+.menu a:hover{color:var(--czerwien)}
+.menu a[aria-current]::after{content:"";position:absolute;left:6px;right:6px;bottom:2px;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 8' preserveAspectRatio='none'%3E%3Cpath d='M1 7Q50 -3 99 7' fill='none' stroke='%23E3000F' stroke-width='2.6' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.menu .kontakt{margin-left:8px;background:var(--granat);color:#fff;transform:skewX(var(--skos));padding:12px 16px}
+.menu .kontakt span{display:inline-block;transform:skewX(12deg)}
+.menu .kontakt:hover{background:var(--czerwien);color:#fff}
+.burger{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer;color:var(--granat)}
+.burger svg{width:28px;height:28px}
+@media (max-width:1180px){.menu .opc{display:none}}
+@media (max-width:900px){
+ .top .w{height:62px}.logo img{width:150px}
+ .burger{display:block}
+ .menu{display:none;position:fixed;inset:62px 0 0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--wn) 32px;overflow:auto}
+ .menu.otw{display:flex}
+ .menu a,.menu .opc{display:block;font-size:19px;padding:16px 0;border-bottom:1px solid var(--linia)}
+ .menu a[aria-current]::after{left:0;right:auto;width:90px;bottom:6px}
+ .menu .kontakt{margin:20px 0 0;text-align:center;padding:16px}
+}
+
+/* pierwszy ekran */
+.hero{position:relative;height:calc(100svh - 90px);min-height:600px;max-height:1240px;color:#fff;overflow:hidden;background:var(--granat-g)}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%}
+.hero img{object-fit:cover;object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,20,51,.62) 0,rgba(6,20,51,.38) 42%,rgba(6,20,51,0) 70%),linear-gradient(180deg,rgba(6,20,51,0) 30%,rgba(6,20,51,.55) 58%,rgba(6,20,51,.92) 100%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(70px,9vw,120px)}
+.hero h2{color:#fff;font-size:clamp(28px,4.2vw,62px);font-weight:800;max-width:17em;line-height:1.08;margin:16px 0 0;text-wrap:balance}
+.hero p{max-width:40em;font-size:clamp(16px,1.35vw,20px);margin:16px 0 0;color:#fff}
+.meta{font-size:14px;color:var(--blady);margin-top:10px}
+.hero .meta{color:#E4E8F0;margin-top:14px;font-size:15px}
+.tag{display:inline-block;align-self:flex-start;background:var(--czerwien);color:#fff;font:700 13px/1 var(--h);padding:6px 11px 7px;transform:skewX(var(--skos))}
+.tag span{display:inline-block;transform:skewX(12deg)}
+.tag.gr{background:var(--granat)}
+.btn{display:inline-block;align-self:flex-start;background:var(--czerwien);color:#fff;font:700 16px/1 var(--h);padding:16px 26px;transform:skewX(var(--skos));margin-top:26px;transition:background .2s}
+.btn span{display:inline-block;transform:skewX(12deg)}
+.btn:hover{background:#B8000C}
+.luk{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:clamp(34px,5vw,74px);display:block}
+@media (max-width:900px){.hero{height:calc(100svh - 62px);min-height:560px}}
+@media (max-width:700px){
+ .hero img{object-position:50% 40%}
+ .hero::after{background:linear-gradient(180deg,rgba(6,20,51,0) 22%,rgba(6,20,51,.6) 46%,rgba(6,20,51,.95) 100%)}
+ .hero .w{padding-bottom:46px}
+ .hero h2{font-size:clamp(25px,7.2vw,31px);margin-top:12px}
+ .hero p{font-size:15.5px;line-height:1.5;margin-top:12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .hero .meta{font-size:13.5px;margin-top:10px}
+ .btn{margin-top:20px;padding:15px 22px}
+}
+
+/* pasek popularnych */
+.biez{padding:28px 0 8px}
+.biez h2{font-size:18px;margin-bottom:14px}
+.biez ol{list-style:none;margin:0;padding:0 0 6px;display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.biez li{flex:0 0 300px;scroll-snap-align:start;display:flex;gap:12px;align-items:flex-start}
+.biez a{font:600 15px/1.35 var(--h);color:var(--granat)}
+.biez a:hover{color:var(--czerwien)}
+.kaps{flex:none;font:700 12.5px/1 var(--h);color:#fff;background:var(--granat);border:2px solid var(--logo-czerw);border-radius:999px;padding:5px 9px;margin-top:1px;white-space:nowrap}
+@media (min-width:1100px){.biez ol{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible}.biez li{display:block}.biez .kaps{display:inline-block;margin-bottom:10px}.biez a{display:block}}
+@media (max-width:900px){.biez li{flex-basis:78%}}
+
+/* naglowki sekcji */
+.sek{padding:clamp(44px,6vw,80px) 0}
+.sek-g{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.sek-g h2{font-size:clamp(24px,2.4vw,32px);font-weight:800;display:flex;align-items:center;gap:14px;min-width:0}
+@media (min-width:621px){.sek-g h2{white-space:nowrap}}
+@media (max-width:620px){.sek-g .l{display:none}.sek-g{justify-content:space-between;align-items:flex-end}}
+.sek-g h2::before{content:"";width:34px;height:22px;flex:none;background:linear-gradient(90deg,var(--czerwien) 0 7px,transparent 7px 13px,var(--czerwien) 13px 20px,transparent 20px 26px,var(--nieb) 26px 33px);transform:skewX(-24deg)}
+.sek-g .l{flex:1;height:2px;background:var(--granat);opacity:.12}
+.sek-g .wiecej{font:600 15px/1 var(--h);color:var(--czerwien);white-space:nowrap}
+.sek-g .wiecej:hover{text-decoration:underline}
+
+/* karty */
+.k{display:block}
+.k .f{overflow:hidden;background:var(--szary);aspect-ratio:3/2}
+.k .f img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.k:hover .f img{transform:scale(1.035)}
+.k .tag{margin-top:14px}
+.k h3{font-size:19px;font-weight:700;margin-top:10px;line-height:1.25}
+.k:hover h3{color:var(--czerwien)}
+.k p{margin:8px 0 0;color:#3A4356;font-size:15.5px}
+.siatka{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:34px 30px}
+.siatka .duza{grid-row:span 2}
+.siatka .duza h3{font-size:clamp(23px,2.2vw,32px);font-weight:800;line-height:1.15}
+.siatka .duza .f{aspect-ratio:4/3}
+@media (max-width:1000px){.siatka{grid-template-columns:1fr 1fr}.siatka .duza{grid-column:span 2;grid-row:auto}.siatka .duza .f{aspect-ratio:16/9}}
+@media (max-width:620px){.siatka{grid-template-columns:1fr;gap:30px}.siatka .duza{grid-column:auto}.siatka .duza .f{aspect-ratio:3/2}.k h3{font-size:18.5px}}
+
+/* Na Sygnale - ciemna sekcja */
+.syg{background:var(--granat-g);color:#E7EBF3}
+.syg .sek-g h2{color:#fff}
+.syg .sek-g .l{background:#fff;opacity:.18}
+.syg .sek-g .wiecej{color:#FF6B73}
+.syg .k h3{color:#fff}
+.syg .k:hover h3{color:#FF8A90}
+.syg .meta{color:#AEB8CC}
+.rzad{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+@media (max-width:1000px){.rzad{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,42%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-right:calc(-1*var(--wn));padding-right:var(--wn);scrollbar-width:thin}.rzad .k{scroll-snap-align:start}}
+@media (max-width:620px){.rzad{grid-auto-columns:80%}}
+
+/* kultura i sport */
+.dwie{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,5vw,72px)}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{border-top:1px solid var(--linia)}
+.lista a{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:16px 0;align-items:start}
+.lista img{width:132px;aspect-ratio:3/2;object-fit:cover;background:var(--szary)}
+.lista h3{font-size:17px;font-weight:700;line-height:1.28}
+.lista a:hover h3{color:var(--czerwien)}
+.lista .meta{margin-top:6px;font-size:13.5px}
+.lista.bez a{grid-template-columns:1fr}
+@media (max-width:900px){.dwie{grid-template-columns:1fr}}
+@media (max-width:420px){.lista a{grid-template-columns:108px 1fr;gap:14px}.lista img{width:108px}.lista h3{font-size:16px}}
+
+/* smaki */
+.smaki{background:var(--szary)}
+.smaki .k{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.smaki .k .f{aspect-ratio:4/3}
+.smaki .k h3{font-size:clamp(24px,2.6vw,36px);font-weight:800}
+.smaki .k p{font-size:17px;margin-top:14px}
+@media (max-width:800px){.smaki .k{grid-template-columns:1fr}}
+
+/* redakcja */
+.red{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,5vw,80px);align-items:start}
+.red .lead{font-size:clamp(19px,1.7vw,23px);line-height:1.5;color:var(--granat);margin:0}
+.red .dane{margin-top:22px;color:#3A4356;font-size:15.5px}
+.ludzie{list-style:none;margin:0;padding:0}
+.ludzie li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--linia)}
+.ludzie li:last-child{border-bottom:1px solid var(--linia)}
+.ludzie b{font:700 18px/1.3 var(--h);color:var(--granat);display:block}
+.ludzie span{color:var(--blady);font-size:14.5px}
+.ludzie a{color:var(--czerwien);font-size:15px;align-self:center}
+.ludzie a:hover{text-decoration:underline}
+@media (max-width:900px){.red{grid-template-columns:1fr}}
+@media (max-width:620px){.ludzie li{flex-direction:column;gap:4px}.ludzie a{align-self:flex-start}}
+
+/* dla firm */
+.firmy{border-top:1px solid var(--linia)}
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px)}
+.trzy h3{font-size:22px;font-weight:800}
+.trzy p{margin:12px 0 0;color:#3A4356}
+.trzy ul{margin:12px 0 0;padding-left:18px;color:#3A4356}
+.trzy li{margin:3px 0}
+.trzy .mail{display:inline-block;margin-top:16px;font:700 16px/1.3 var(--h);color:var(--czerwien);border-bottom:2px solid currentColor;padding-bottom:2px}
+@media (max-width:900px){.trzy{grid-template-columns:1fr}}
+
+/* stopka */
+.stopka{background:var(--szary);border-top:4px solid var(--granat);padding:48px 0 28px;font-size:15px;color:#3A4356}
+.stopka .g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.stopka img{width:190px}
+.stopka h3{font-size:16px;margin-bottom:10px}
+.stopka ul{list-style:none;margin:0;padding:0}
+.stopka li{margin:6px 0}
+.stopka a:hover{color:var(--czerwien)}
+.stopka .d{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--linia);margin-top:36px;padding-top:20px;font-size:14px}
+@media (max-width:800px){.stopka .g{grid-template-columns:1fr 1fr}.stopka .g>div:first-child{grid-column:span 2}}
+
+/* znak Wylinki */
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}.k .f img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="w">
+  <a class="logo" href="./" aria-label="InfoKraków24 - strona główna"><img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w" sizes="(max-width:900px) 150px, 240px" width="330" height="110" alt="InfoKraków24 - Małopolski Serwis Informacyjny"></a>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 8h20M3 14h20M2 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+  <nav class="menu" id="menu" aria-label="Działy">
+   <a href="./" aria-current="page">Strona główna</a>
+   <a href="#region">Wiadomości z regionu</a>
+   <a href="#sygnal">Na Sygnale</a>
+   <a href="#kultura">Kultura</a>
+   <a href="#sport">Sport</a>
+   <a class="opc" href="#smaki">Smaki i podróże</a>
+   <a href="#redakcja">Redakcja</a>
+   <a class="kontakt" href="#kontakt"><span>Kontakt</span></a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<h1 class="sr">InfoKraków24 - wiadomości z Krakowa i Małopolski</h1>
+
+<section class="hero" aria-label="Temat dnia">
+ <picture>
+  <source media="(max-width:700px)" srcset="img/jarmark-tel-720.webp 720w, img/jarmark-tel-1060.webp 1060w" sizes="125vw">
+  <img src="img/jarmark-1920.webp" srcset="img/jarmark-1280.webp 1280w, img/jarmark-1920.webp 1920w, img/jarmark-2560.webp 2560w" sizes="100vw" width="2560" height="1708" alt="Świetlny anioł na Jarmarku Bożonarodzeniowym na Rynku Głównym w Krakowie" fetchpriority="high">
+ </picture>
+ <div class="w">
+  <span class="tag"><span>Kultura</span></span>
+  <h2>Kraków rozbłyśnie świąteczną atmosferą. Jarmark Bożonarodzeniowy wraca na Rynek Główny</h2>
+  <p>Od 27 listopada 2026 roku serce Krakowa ponownie wypełni się świątecznym klimatem. Na Rynku Głównym rozpocznie się jeden z najbardziej wyczekiwanych wydarzeń sezonu zimowego - Jarmark Bożonarodzeniowy, który potrwa aż do 1 stycznia.</p>
+  <div class="meta">Joanna Schoefer, 20 listopada 2026</div>
+  <a class="btn" href="https://www.infokrakow24.pl/89958/krakow-rozblysnie-swiateczna-atmosfera-jarmark-bozonarodzeniowy-wraca-na-rynek-glowny/"><span>Czytaj artykuł</span></a>
+ </div>
+ <svg class="luk" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0 74V58Q720 -18 1440 58V74Z" fill="#fff"/><path d="M0 56Q720 -20 1440 56" fill="none" stroke="#F80404" stroke-width="3.5" vector-effect="non-scaling-stroke"/></svg>
+</section>
+
+<section class="biez" aria-labelledby="pop">
+ <div class="w">
+  <h2 id="pop">Popularne wiadomości</h2>
+  <ol>
+   <li><span class="kaps">2.12 13:15</span><a href="https://www.infokrakow24.pl/90110/pistolet-amunicja-i-narkotyki-w-mieszkaniu-26-latka-mezczyzna-trafil-do-aresztu/">Pistolet, amunicja i narkotyki w mieszkaniu 26-latka. Mężczyzna trafił do aresztu</a></li>
+   <li><span class="kaps">2.12 13:02</span><a href="https://www.infokrakow24.pl/90101/wiecej-tramwajow-w-weekendy-krakow-zwieksza-czestotliwosc-kursow-na-kolejnych-liniach/">Więcej tramwajów w weekendy. Kraków zwiększa częstotliwość kursów na kolejnych liniach</a></li>
+   <li><span class="kaps">2.12 12:54</span><a href="https://www.infokrakow24.pl/90097/zmiana-w-krakowskim-magistracie-jan-machowski-nowym-szefem-komunikacji-spolecznej/">Zmiana w krakowskim magistracie. Jan Machowski nowym szefem komunikacji społecznej</a></li>
+   <li><span class="kaps">2.12 12:46</span><a href="https://www.infokrakow24.pl/90093/krakow-zaciska-pasa-ale-inwestuje-w-przyszlosc-rekordowy-budzet-dla-edukacji-i-nowe-linie-tramwajowe/">Kraków zaciska pasa, ale inwestuje w przyszłość. Rekordowy budżet dla edukacji i nowe linie tramwajowe</a></li>
+   <li><span class="kaps">30.11 14:25</span><a href="https://www.infokrakow24.pl/90086/movember-w-krakowie-bezplatne-konsultacje-urologiczne-i-usg-dla-mezczyzn/">Movember w Krakowie. Bezpłatne konsultacje urologiczne i USG dla mężczyzn</a></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sek" id="region" aria-labelledby="h-region">
+ <div class="w">
+  <div class="sek-g"><h2 id="h-region">Wiadomości z regionu</h2><span class="l"></span><a class="wiecej" href="https://www.infokrakow24.pl/category/region/">Więcej</a></div>
+  <div class="siatka">
+   <a class="k duza" href="https://www.infokrakow24.pl/90093/krakow-zaciska-pasa-ale-inwestuje-w-przyszlosc-rekordowy-budzet-dla-edukacji-i-nowe-linie-tramwajowe/">
+    <div class="f"><img src="img/budzet-1200.webp" srcset="img/budzet-640.webp 640w, img/budzet-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 92vw, 560px" width="1200" height="801" alt="Prezentacja projektu budżetu Krakowa na 2027 rok w Sali Obrad" loading="lazy" decoding="async"></div>
+    <span class="tag"><span>Wiadomości z regionu</span></span>
+    <h3>Kraków zaciska pasa, ale inwestuje w przyszłość. Rekordowy budżet dla edukacji i nowe linie tramwajowe</h3>
+    <p>Prezydent Łukasz Gibała przedstawił projekt budżetu Krakowa na 2027 rok. Miasto planuje oszczędności sięgające 375 mln zł, ograniczenie deficytu oraz rekordowe inwestycje w edukację i transport publiczny.</p>
+    <div class="meta">Bogusław Świerzowski, 2 grudnia 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/90097/zmiana-w-krakowskim-magistracie-jan-machowski-nowym-szefem-komunikacji-spolecznej/">
+    <div class="f"><img src="img/magistrat-640.webp" srcset="img/magistrat-640.webp 640w, img/magistrat-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 45vw, 400px" width="640" height="427" alt="Gmach Urzędu Miasta Krakowa" loading="lazy" decoding="async"></div>
+    <span class="tag gr"><span>Komunikaty</span></span>
+    <h3>Zmiana w krakowskim magistracie. Jan Machowski nowym szefem komunikacji społecznej</h3>
+    <div class="meta">Bogusław Świerzowski, 2 grudnia 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/90082/bohaterowie-rynku-glownego-krakowscy-straznicy-miejscy-uhonorowani-za-odwage-podczas-tragicznych-wydarzen/">
+    <div class="f"><img src="img/straz-miejska-640.webp" srcset="img/straz-miejska-640.webp 640w, img/straz-miejska-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 45vw, 400px" width="640" height="427" alt="Wyróżnieni funkcjonariusze Straży Miejskiej Miasta Krakowa" loading="lazy" decoding="async"></div>
+    <span class="tag"><span>Wiadomości z regionu</span></span>
+    <h3>Bohaterowie Rynku Głównego. Krakowscy strażnicy miejscy uhonorowani za odwagę</h3>
+    <div class="meta">Bogusław Świerzowski, 30 listopada 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/90086/movember-w-krakowie-bezplatne-konsultacje-urologiczne-i-usg-dla-mezczyzn/">
+    <div class="f"><img src="img/movember-640.webp" srcset="img/movember-640.webp 640w, img/movember-1200.webp 1200w" sizes="(max-width:620px) 92vw, (max-width:1000px) 45vw, 400px" width="640" height="427" alt="Lekarz wypełniający dokumentację" loading="lazy" decoding="async"></div>
+    <span class="tag"><span>Wiadomości z regionu</span></span>
+    <h3>Movember w Krakowie. Bezpłatne konsultacje urologiczne i USG dla mężczyzn</h3>
+    <div class="meta">Milena Kącka, 30 listopada 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/90033/pilotazowy-przycisk-sos-w-krakowie-nowy-punkt-alarmowy-na-bulwarze-czerwienskim/">
+    <div class="f"><img src="img/sos-640.webp" srcset="img/sos-640.webp 640w, img/sos-1200.webp 900w" sizes="(max-width:620px) 92vw, (max-width:1000px) 45vw, 400px" width="640" height="480" alt="Punkt alarmowy SOS na Bulwarze Czerwieńskim, w tle Wawel" loading="lazy" decoding="async"></div>
+    <span class="tag"><span>Wiadomości z regionu</span></span>
+    <h3>Pilotażowy przycisk SOS w Krakowie. Nowy punkt alarmowy na Bulwarze Czerwieńskim</h3>
+    <div class="meta">Milena Kącka, 23 listopada 2026</div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="sek syg" id="sygnal" aria-labelledby="h-syg">
+ <div class="w">
+  <div class="sek-g"><h2 id="h-syg">Na Sygnale</h2><span class="l"></span><a class="wiecej" href="https://www.infokrakow24.pl/category/sygnal/">Więcej</a></div>
+  <div class="rzad">
+   <a class="k" href="https://www.infokrakow24.pl/90110/pistolet-amunicja-i-narkotyki-w-mieszkaniu-26-latka-mezczyzna-trafil-do-aresztu/">
+    <div class="f"><img src="img/pistolet-640.webp" width="640" height="524" alt="Zabezpieczony pistolet z dwoma magazynkami" loading="lazy" decoding="async"></div>
+    <h3>Pistolet, amunicja i narkotyki w mieszkaniu 26-latka. Mężczyzna trafił do aresztu</h3>
+    <div class="meta">2 grudnia 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/90041/babciu-ratuj-mnie-87-latka-stracila-ponad-50-tysiecy-zlotych-w-oszustwie-na-szczepionke/">
+    <div class="f"><img src="img/oszustwo-640.webp" width="640" height="425" alt="Radiowóz policji" loading="lazy" decoding="async"></div>
+    <h3>„Babciu, ratuj mnie”. 87-latka straciła ponad 50 tysięcy złotych w oszustwie „na szczepionkę”</h3>
+    <div class="meta">23 listopada 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/89971/pracownica-banku-z-miechowa-wyludzila-170-tys-zl-pozyczki-zaciagala-na-dane-klientow/">
+    <div class="f"><img src="img/miechow-640.webp" width="640" height="426" alt="Kajdanki" loading="lazy" decoding="async"></div>
+    <h3>Pracownica banku z Miechowa wyłudziła 170 tys. zł. Pożyczki zaciągała na dane klientów</h3>
+    <div class="meta">20 listopada 2026</div>
+   </a>
+   <a class="k" href="https://www.infokrakow24.pl/89938/12-tysiecy-skontrolowanych-cudzoziemcow-straz-graniczna-nasila-dzialania-w-malopolsce/">
+    <div class="f"><img src="img/straz-graniczna-640.webp" width="640" height="427" alt="Funkcjonariusz Straży Granicznej podczas kontroli" loading="lazy" decoding="async"></div>
+    <h3>12 tysięcy skontrolowanych cudzoziemców. Straż Graniczna nasila działania w Małopolsce</h3>
+    <div class="meta">19 listopada 2026</div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="sek" aria-label="Kultura i sport">
+ <div class="w dwie">
+  <div id="kultura">
+   <div class="sek-g"><h2>Kultura</h2><span class="l"></span><a class="wiecej" href="https://www.infokrakow24.pl/category/kultura/">Więcej</a></div>
+   <a class="k" href="https://www.infokrakow24.pl/90044/mocak-ma-nowego-dyrektora-grzegorz-kuzma-pokieruje-muzeum-od-1-grudnia/">
+    <div class="f"><img src="img/mocak-1200.webp" srcset="img/mocak-640.webp 640w, img/mocak-1200.webp 1200w" sizes="(max-width:900px) 92vw, 680px" width="1200" height="800" alt="Grzegorz Kuźma, nowy dyrektor MOCAK, z przedstawicielami miasta" loading="lazy" decoding="async"></div>
+    <h3>MOCAK ma nowego dyrektora. Grzegorz Kuźma pokieruje muzeum od 1 grudnia</h3>
+    <p>Grzegorz Kuźma został powołany na stanowisko dyrektora Muzeum Sztuki Współczesnej w Krakowie MOCAK. Nowe obowiązki obejmie 1 grudnia.</p>
+    <div class="meta">Joanna Schoefer, 24 listopada 2026</div>
+   </a>
+   <ul class="lista" style="margin-top:24px">
+    <li><a href="https://www.infokrakow24.pl/89950/weekend-w-krakowie-festiwale-koncerty-spacery-i-rodzinne-atrakcje-co-warto-zrobic-w-najblizszych-dniach/"><img src="img/kalendarium-640.webp" width="640" height="357" alt="Ilustracja kalendarium kulturalnego Krakowa" loading="lazy" decoding="async"><div><h3>Weekend w Krakowie. Festiwale, koncerty, spacery i rodzinne atrakcje</h3><div class="meta">20 listopada 2026</div></div></a></li>
+    <li><a href="https://www.infokrakow24.pl/89963/osadzanie-chochola-w-rydlowce-bronowicka-tradycja-ozyje-ponownie/"><img src="img/chochol-640.webp" width="560" height="374" alt="Osadzanie chochoła w Rydlówce" loading="lazy" decoding="async"><div><h3>Osadzanie chochoła w Rydlówce. Bronowicka tradycja ożyje ponownie</h3><div class="meta">20 listopada 2026</div></div></a></li>
+   </ul>
+  </div>
+  <div id="sport">
+   <div class="sek-g"><h2>Sport</h2><span class="l"></span><a class="wiecej" href="https://www.infokrakow24.pl/category/sport/">Więcej</a></div>
+   <a class="k" href="https://www.infokrakow24.pl/89828/dzis-otwarcie-lodowej-areny-ksos-nowe-lodowisko-rozpoczyna-dzialalnosc/">
+    <div class="f"><img src="img/lodowisko-1200.webp" srcset="img/lodowisko-640.webp 640w, img/lodowisko-1200.webp 1200w" sizes="(max-width:900px) 92vw, 560px" width="1200" height="801" alt="Tafla Lodowej Areny KSOS" loading="lazy" decoding="async"></div>
+    <h3>Dziś otwarcie Lodowej Areny KSOS. Nowe lodowisko rozpoczyna działalność</h3>
+    <div class="meta">Bogusław Świerzowski, 6 listopada 2026</div>
+   </a>
+   <ul class="lista" style="margin-top:24px">
+    <li><a href="https://www.infokrakow24.pl/89914/od-szkolnego-boiska-do-reprezentacji-polski-trwaja-zapisy-do-xxvii-edycji-pucharu-tymbark/"><img src="img/puchar-tymbark-640.webp" width="640" height="427" alt="Zwycięzcy poprzedniej edycji Pucharu Tymbark" loading="lazy" decoding="async"><div><h3>Od szkolnego boiska do reprezentacji Polski. Trwają zapisy do XXVII edycji Pucharu Tymbark</h3><div class="meta">16 listopada 2026</div></div></a></li>
+   </ul>
+   <div class="sek-g" style="margin:40px 0 4px"><h2 style="font-size:22px">Komunikaty</h2><span class="l"></span></div>
+   <ul class="lista bez">
+    <li><a href="https://www.infokrakow24.pl/90037/imgw-ostrzega-przed-oblodzeniem-w-krakowie-uwaga-na-sliskie-drogi-i-chodniki/"><div><h3>IMGW ostrzega przed oblodzeniem w Krakowie. Uwaga na śliskie drogi i chodniki</h3><div class="meta">23 listopada 2026</div></div></a></li>
+    <li><a href="https://www.infokrakow24.pl/90026/nowe-zasady-strefy-czystego-transportu-krakowianie-beda-mogli-zabrac-glos/"><div><h3>Nowe zasady Strefy Czystego Transportu. Krakowianie będą mogli zabrać głos</h3><div class="meta">23 listopada 2026</div></div></a></li>
+    <li><a href="https://www.infokrakow24.pl/89945/przedswiateczny-karp-dla-krakowa-tradycyjne-spotkania-wracaja-do-szesciu-dzielnic-miasta/"><div><h3>Przedświąteczny karp dla Krakowa. Tradycyjne spotkania wracają do sześciu dzielnic miasta</h3><div class="meta">20 listopada 2026</div></div></a></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sek smaki" id="smaki" aria-labelledby="h-smaki">
+ <div class="w">
+  <div class="sek-g"><h2 id="h-smaki">Smaki i smaczki</h2><span class="l"></span><a class="wiecej" href="https://www.infokrakow24.pl/category/smaki/">Więcej</a></div>
+  <a class="k" href="https://www.infokrakow24.pl/90061/kulinarne-morskie-opowiesci/">
+   <div class="f"><img src="img/rejs-1200.webp" srcset="img/rejs-640.webp 640w, img/rejs-1200.webp 1200w" sizes="(max-width:800px) 92vw, 640px" width="1200" height="900" alt="Lodziarnia na pokładzie statku wycieczkowego" loading="lazy" decoding="async"></div>
+   <div>
+    <span class="tag gr"><span>Podróże dalekie i bliskie</span></span>
+    <h3>Kulinarne morskie opowieści</h3>
+    <p>Statek wycieczkowy to pływające „inteligentne miasto”, będące hotelem, miejscem sportu i rozrywki. To dobre miejsce na wypad grupy znajomych, podróż poślubną, spotkanie rodzinne i podróż we dwoje.</p>
+    <div class="meta">Redakcja Infokrakow24, 24 listopada 2026</div>
+   </div>
+  </a>
+ </div>
+</section>
+
+<section class="sek" id="redakcja" aria-labelledby="h-red">
+ <div class="w">
+  <div class="sek-g"><h2 id="h-red">Redakcja</h2><span class="l"></span></div>
+  <div class="red">
+   <div>
+    <p class="lead">InfoKraków24 to Małopolski Serwis Informacyjny. Od 2010 roku opublikowaliśmy ponad 10 300 artykułów o Krakowie i regionie: wiadomości, sprawy kryminalne, kulturę, sport i komunikaty dla mieszkańców.</p>
+    <p class="dane">Wpis do Rejestru Dzienników i Czasopism pod nr Pr 173/10.<br>Wydawca: Przedsiębiorstwo Wielobranżowe „SPECIAL” Joanna Schoefer, ul. Siarczanogórska 5, 30-698 Kraków.</p>
+   </div>
+   <ul class="ludzie">
+    <li><div><b>Joanna Schoefer</b><span>Redaktor naczelna</span></div><a href="mailto:j.schoefer@infokrakow24.pl">j.schoefer@infokrakow24.pl</a></li>
+    <li><div><b>Bogusław Świerzowski</b><span>Dziennikarz, fotoreporter</span></div><a href="mailto:b.swierzowski@infokrakow24.pl">b.swierzowski@infokrakow24.pl</a></li>
+    <li><div><b>Jan Graczyński</b><span>Dziennikarz, fotoreporter</span></div><a href="mailto:j.graczynski@infokrakow24.pl">j.graczynski@infokrakow24.pl</a></li>
+    <li><div><b>Piotr Wojnarowski</b><span>Dziennikarz, fotoreporter</span></div><a href="mailto:p.wojnarowski@infokrakow24.pl">p.wojnarowski@infokrakow24.pl</a></li>
+    <li><div><b>Wiesław Stempak</b><span>Fotoreporter</span></div><a href="mailto:w.stempak@infokrakow24.pl">w.stempak@infokrakow24.pl</a></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sek firmy" id="kontakt" aria-labelledby="h-firmy">
+ <div class="w">
+  <div class="sek-g"><h2 id="h-firmy">Reklama, patronat, współpraca</h2><span class="l"></span></div>
+  <div class="trzy">
+   <div>
+    <h3>Reklama w portalu</h3>
+    <p>Materiały InfoKraków24 trafiają do mieszkańców, przedsiębiorców, organizacji i instytucji, którym zależy na świadomym uczestnictwie w życiu miasta. Przygotowujemy:</p>
+    <ul><li>kampanie display,</li><li>artykuły sponsorowane,</li><li>materiały wideo,</li><li>patronaty i dedykowane formaty promocyjne.</li></ul>
+    <a class="mail" href="mailto:reklama@infokrakow24.pl">reklama@infokrakow24.pl</a>
+   </div>
+   <div>
+    <h3>Patronat medialny</h3>
+    <p>Organizujesz imprezę, wydarzenie kulturalne albo zawody sportowe? Portal obejmuje patronat medialny nad interesującymi wydarzeniami kulturalnymi i społecznymi. Objęcie patronatu jest bezpłatne: artykuł na stronie głównej, informacja w dziale „patronat medialny”, w zamian nasze logo na materiałach wydarzenia.</p>
+    <a class="mail" href="mailto:redakcja@infokrakow24.pl">redakcja@infokrakow24.pl</a>
+   </div>
+   <div>
+    <h3>Pisz z nami</h3>
+    <p>Szukamy osób do współpracy przy redagowaniu i pisaniu artykułów o Krakowie oraz krótkich felietonów o bieżących sprawach. Sport, muzyka, recenzje filmów i przedstawień, reportaże - jeśli potrafisz ocenić zdarzenia obiektywnie, napisz z dopiskiem „Współpraca”.</p>
+    <a class="mail" href="mailto:pw.special@infokrakow24.pl">pw.special@infokrakow24.pl</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="w">
+  <div class="g">
+   <div>
+    <img src="img/logo-330.webp" srcset="img/logo-330.webp 330w, img/logo-660.webp 660w" sizes="190px" width="330" height="110" alt="InfoKraków24" loading="lazy" decoding="async">
+    <p style="margin:16px 0 0">Przedsiębiorstwo Wielobranżowe „SPECIAL” Joanna Schoefer<br>ul. Siarczanogórska 5, 30-698 Kraków<br>NIP 679-226-08-65<br>tel. <a href="tel:+48530012501">530 012 501</a>, <a href="mailto:pw.special@infokrakow24.pl">pw.special@infokrakow24.pl</a></p>
+   </div>
+   <div>
+    <h3>Działy</h3>
+    <ul><li><a href="#region">Wiadomości z regionu</a></li><li><a href="#sygnal">Na Sygnale</a></li><li><a href="#kultura">Kultura</a></li><li><a href="#sport">Sport</a></li><li><a href="#smaki">Smaki i smaczki</a></li></ul>
+   </div>
+   <div>
+    <h3>Portal</h3>
+    <ul><li><a href="#redakcja">Redakcja</a></li><li><a href="#kontakt">Reklama i patronat</a></li><li><a href="https://www.infokrakow24.pl/regulamin-serwisu/">Regulamin serwisu</a></li><li><a href="https://www.infokrakow24.pl/polityka-prywatnosci/">Polityka prywatności</a></li></ul>
+   </div>
+  </div>
+  <div class="d">
+   <span>© 2010-<span id="rok">2026</span> InfoKraków24.pl</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=infokrakow24.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var b=document.querySelector('.burger'),m=document.getElementById('menu');
+ b.addEventListener('click',function(){var o=m.classList.toggle('otw');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+ m.addEventListener('click',function(e){if(e.target.closest('a')&&m.classList.contains('otw')){m.classList.remove('otw');b.setAttribute('aria-expanded','false');document.body.style.overflow=''}});
+ document.getElementById('rok').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
